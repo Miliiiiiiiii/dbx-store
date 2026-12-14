@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "com.milii.termhive",
   "publisher": "milii",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "TermHive",
   "description": "SSH terminal + SFTP file manager as native DBX connections. Open a saved connection to get a terminal and file transfers in a DBX tab.",
-  "icon": "https://raw.githubusercontent.com/Miliiiiiiiii/TermHive/main/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/Miliiiiiiiii/TermHive/0.1.1/assets/plugin.svg",
   "tags": [
     "ssh",
     "terminal",
@@ -14,16 +14,15 @@
     "devops"
   ],
   "permissions": [
-    "host.ai",
     "host.binary",
     "host.clipboard:read",
     "host.events",
     "host.workbench"
   ],
-  "source": "https://github.com/Miliiiiiiiii/TermHive/tree/0.1.0",
+  "source": "https://github.com/Miliiiiiiiii/TermHive/tree/0.1.1",
   "homepage": "https://github.com/Miliiiiiiiii/TermHive",
   "license": "MIT",
-  "releaseNotes": "Stable 0.1.0. SSH terminal + SFTP file manager as native DBX connections: saved servers open as terminal tabs with a file panel, transfers, broadcast input, session logging and AI (MCP) inspection tools. See the repository CHANGELOG for the full rc-series convergence.",
+  "releaseNotes": "Store-review hardening release: the exec_readonly allowlist now rejects every write-output form found in review (sort -o/--output/--compress-program, uniq output argument, git --output, file -C, date -s, hostname with arguments), the MCP tool table matches the backend exactly (9 tools, undeclared tail tools removed), and the unused host.ai permission is dropped.",
   "localizations": {
     "zh-CN": {
       "name": "TermHive",
@@ -33,33 +32,33 @@
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0/com.milii.termhive-0.1.0-darwin-arm64.dbxp",
-      "sha256": "141cee5d01e4665ae787a77357c04c6cdd47644aef75cccef7e55d8f5be7dbde",
-      "size": 4475805
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.1/com.milii.termhive-0.1.1-darwin-arm64.dbxp",
+      "sha256": "44342c6585297bbed799d0dd755eea13ff1b9f47d6a1707a34574f3b6be0aaad",
+      "size": 4457339
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0/com.milii.termhive-0.1.0-darwin-x64.dbxp",
-      "sha256": "24dc7c1c0ceb8a34dc0b414f5c9525395321cb3d02fc8e22b2897355b3fb84fd",
-      "size": 4655831
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.1/com.milii.termhive-0.1.1-darwin-x64.dbxp",
+      "sha256": "b76ade1f3be1fcd8cd7096ccbbd93e086c0a28f0d18f328c944eb4eb2e589c06",
+      "size": 4636387
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0/com.milii.termhive-0.1.0-linux-arm64.dbxp",
-      "sha256": "231ba817d28b9f7afabee14698997531b1df175177712a7900d28bee6251d2a6",
-      "size": 4456404
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.1/com.milii.termhive-0.1.1-linux-arm64.dbxp",
+      "sha256": "4b23fb2656e288fd7d4ffafe18600660d58ffa4b42371d9e0be6e91565c63285",
+      "size": 4436847
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0/com.milii.termhive-0.1.0-linux-x64.dbxp",
-      "sha256": "2599723d87a2ae312ee0d4ee6b2bad3712e7e922139aac0805ef584cb005b15d",
-      "size": 4708560
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.1/com.milii.termhive-0.1.1-linux-x64.dbxp",
+      "sha256": "9495b1fbbbbcbab77b14d6ec7b0aa390a0f045227055beec6ecb6ccbebfffbfc",
+      "size": 4689843
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0/com.milii.termhive-0.1.0-windows-x64.dbxp",
-      "sha256": "180c39b4ec0d4ec859f36eb8f9dfdf770d2d0fafcffd8045ea165ed0f325a4d0",
-      "size": 4907837
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.1/com.milii.termhive-0.1.1-windows-x64.dbxp",
+      "sha256": "a930db32cd7a65c06d99a3ffc630ab7449b931edc5e6f0ebcf7f9fe72cdf7e53",
+      "size": 4891008
     }
   ]
 }
